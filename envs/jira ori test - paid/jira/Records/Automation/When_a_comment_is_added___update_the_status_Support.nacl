@@ -214,6 +214,7 @@ jira.Automation When_a_comment_is_added___update_the_status_Support@sssss_08594s
   editRestrictions = {
     trigger = "CONFIG_ONLY"
     components = "CONFIG_ONLY"
+    details = "UNRESTRICTED"
     allowConversionToNormalRule = false
   }
   isAgentic = false

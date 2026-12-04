@@ -24,12 +24,7 @@ jira.ObjectType a_software_registry_a_technical_services_a_capabilities {
   }
   schemaLabel = "a_software_registry"
   schemaDisplayLabel = "Software Registry"
-  iconId = {
-    id = "adf7eea7-0f71-457c-a7cd-ae81832ec035"
-    name = "Capabilities Services"
-    url16 = "https://assets-media.atlassian.com/assets/icons/icons16/Capabilities%20Services%20V2.png"
-    url48 = "https://assets-media.atlassian.com/assets/icons/icons48/Capabilities%20Services%20V2.png"
-  }
+  iconId = "adf7eea7-0f71-457c-a7cd-ae81832ec035"
   _parent = [
     jira.ObjectSchema.instance.a_software_registry,
   ]

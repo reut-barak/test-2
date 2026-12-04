@@ -88,6 +88,7 @@ jira.Automation When_a_change_request_is_created___then_attach_the_default_chang
   editRestrictions = {
     trigger = "CONFIG_ONLY"
     components = "CONFIG_ONLY"
+    details = "UNRESTRICTED"
     allowConversionToNormalRule = false
   }
   isAgentic = false
