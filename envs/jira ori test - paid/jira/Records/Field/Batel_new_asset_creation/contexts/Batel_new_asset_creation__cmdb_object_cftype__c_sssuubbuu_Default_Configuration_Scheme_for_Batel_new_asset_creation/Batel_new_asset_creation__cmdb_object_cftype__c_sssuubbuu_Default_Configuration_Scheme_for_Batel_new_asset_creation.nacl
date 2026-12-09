@@ -9,6 +9,7 @@ jira.CustomFieldContext Batel_new_asset_creation__cmdb_object_cftype__c_sssuubbu
     multiple = false
     shouldSetDefaultValuesFromEmptySearch = false
     assignStrict = false
+    objectSchemaDisplayName = "ID2_restored_at_202403211012"
     customFieldId = "customfield_14173"
   }
   _parent = [
