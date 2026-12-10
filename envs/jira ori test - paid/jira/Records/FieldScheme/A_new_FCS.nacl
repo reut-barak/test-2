@@ -131,7 +131,6 @@ jira.FieldScheme A_new_FCS@s {
         {
           workTypeId = "10011"
           isRequired = false
-          description = "Contains users needed for approval. This custom field was created by Jira Service Desk."
           rendererType = "jira-text-renderer"
         },
       ]
