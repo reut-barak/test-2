@@ -24,9 +24,9 @@ jira.ObjectType a_business_portfolio_a_digital_products_a_business_services {
   }
   schemaLabel = "a_business_portfolio"
   schemaDisplayLabel = "Business Portfolio"
-  iconId = "70299bd5-3b9c-4e9a-8222-2b4141221fd5"
   _parent = [
     jira.ObjectSchema.instance.a_business_portfolio,
   ]
   _alias = "a_business_services"
+  libraryIconName = "Business Products"
 }

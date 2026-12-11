@@ -8,7 +8,7 @@ jira.ObjectType repro_8325_a1 {
   parentObjectTypeInherited = false
   schemaLabel = "repro_8325"
   schemaDisplayLabel = "Repro 8325"
-  iconId = "1d82d315-046d-41ba-99cb-29784f2348ca"
+  libraryIconName = "Debian"
   parentObjectTypeId = jira.ObjectSchema.instance.repro_8325
   _parent = [
     jira.ObjectSchema.instance.repro_8325,

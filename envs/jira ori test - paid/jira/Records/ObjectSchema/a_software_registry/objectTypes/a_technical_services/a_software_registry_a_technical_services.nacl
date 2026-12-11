@@ -17,7 +17,7 @@ jira.ObjectType a_software_registry_a_technical_services {
   }
   schemaLabel = "a_software_registry"
   schemaDisplayLabel = "Software Registry"
-  iconId = "672d26b3-8f93-475e-a04c-141f7255f9d9"
+  libraryIconName = "Technical Services"
   parentObjectTypeId = jira.ObjectSchema.instance.a_software_registry
   _parent = [
     jira.ObjectSchema.instance.a_software_registry,

@@ -8,7 +8,7 @@ jira.ObjectType repro_8325_b1 {
   parentObjectTypeInherited = false
   schemaLabel = "repro_8325"
   schemaDisplayLabel = "Repro 8325"
-  iconId = "78a227d9-d69b-4e96-93f7-8e501b475b0c"
+  libraryIconName = "Deployment"
   parentObjectTypeId = jira.ObjectSchema.instance.repro_8325
   _parent = [
     jira.ObjectSchema.instance.repro_8325,

@@ -1,7 +1,7 @@
 jira.Behavior SRD___new_marketing_approval@sbsss {
-  description = ""
+  description = "Test description"
   name = "SRD - new marketing approval"
-  enabled = false
+  enabled = true
   config = [
     {
       event = [
@@ -25,9 +25,7 @@ jira.Behavior SRD___new_marketing_approval@sbsss {
     },
   ]
   product = "jira"
-  projects = [
-    jira.Project.instance.missing_all,
-  ]
+  allProjects = true
   issueTypes = [
     jira.IssueType.instance.Bug,
   ]
