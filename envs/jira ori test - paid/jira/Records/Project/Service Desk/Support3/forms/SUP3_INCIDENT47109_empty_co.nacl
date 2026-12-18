@@ -1,0 +1,377 @@
+jira.Form SUP3_INCIDENT47109_empty_co@uss {
+  design = {
+    conditions = {
+      "1@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10037",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "1",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "2@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10003",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "2",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "3@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "NONE_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10037",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "3",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "4@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "NONE_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10003",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "4",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+    }
+    layout = [
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "extension"
+            attrs = {
+              extensionKey = "question"
+              extensionType = "com.thinktilt.proforma"
+              parameters = {
+                id = 1
+              }
+              text = ""
+              layout = "default"
+              localId = "inc47109-1"
+            }
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE T1 one of, correct 10037"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE T2 one of, source id 10003"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE T3 none of, correct 10037"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE T4 none of, source id 10003"
+              },
+            ]
+          },
+        ]
+      },
+    ]
+    questions = {
+      "1@" = {
+        choices = [
+        ]
+        description = ""
+        jiraField = jira.Field.instance.Impact__select__c
+        label = "Impact"
+        questionKey = ""
+        type = "cd"
+        validation = {
+          rq = false
+        }
+      }
+    }
+    sections = {
+      "1@" = {
+        sectionType = "b"
+        name = "T1 one of, correct 10037"
+        conditions = [
+          "1",
+        ]
+      }
+      "2@" = {
+        sectionType = "b"
+        name = "T2 one of, source id 10003"
+        conditions = [
+          "2",
+        ]
+      }
+      "3@" = {
+        sectionType = "b"
+        name = "T3 none of, correct 10037"
+        conditions = [
+          "3",
+        ]
+      }
+      "4@" = {
+        sectionType = "b"
+        name = "T4 none of, source id 10003"
+        conditions = [
+          "4",
+        ]
+      }
+    }
+    settings = {
+      name = "INCIDENT47109 empty co"
+      submit = {
+        lock = false
+        pdf = false
+      }
+    }
+  }
+  _parent = [
+    jira.Project.instance.Support3,
+  ]
+}
