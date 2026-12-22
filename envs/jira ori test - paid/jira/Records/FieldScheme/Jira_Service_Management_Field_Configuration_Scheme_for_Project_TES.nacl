@@ -203,11 +203,11 @@ jira.FieldScheme Jira_Service_Management_Field_Configuration_Scheme_for_Project_
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Provide a short name to identify this epic."
           rendererType = "jira-text-renderer"
@@ -220,11 +220,11 @@ jira.FieldScheme Jira_Service_Management_Field_Configuration_Scheme_for_Project_
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Status field for Jira use only."
           rendererType = "jira-text-renderer"
@@ -237,11 +237,11 @@ jira.FieldScheme Jira_Service_Management_Field_Configuration_Scheme_for_Project_
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Color field for Jira Software use only."
           rendererType = "jira-text-renderer"
@@ -409,18 +409,18 @@ jira.FieldScheme Jira_Service_Management_Field_Configuration_Scheme_for_Project_
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10000",
-        "10007",
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.Story,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"

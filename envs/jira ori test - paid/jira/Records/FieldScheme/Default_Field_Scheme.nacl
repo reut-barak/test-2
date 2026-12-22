@@ -203,11 +203,11 @@ jira.FieldScheme Default_Field_Scheme@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Provide a short name to identify this epic."
           rendererType = "jira-text-renderer"
@@ -220,11 +220,11 @@ jira.FieldScheme Default_Field_Scheme@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Status field for Jira use only."
           rendererType = "jira-text-renderer"
@@ -237,11 +237,11 @@ jira.FieldScheme Default_Field_Scheme@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Color field for Jira Software use only."
           rendererType = "jira-text-renderer"
@@ -409,18 +409,18 @@ jira.FieldScheme Default_Field_Scheme@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10007",
-        "10000",
+        jira.IssueType.instance.Story,
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -450,25 +450,25 @@ jira.FieldScheme Default_Field_Scheme@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10000",
-        "10009",
-        "10007",
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.Custom_issue_type_two@s,
+        jira.IssueType.instance.Story,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -927,382 +927,382 @@ jira.FieldScheme Default_Field_Scheme@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10068",
-        "10009",
-        "10103",
-        "10090",
-        "10081",
-        "10066",
-        "10101",
-        "10092",
-        "10083",
-        "10007",
-        "10077",
-        "10099",
-        "10096",
-        "10105",
-        "10114",
-        "10087",
-        "10107",
-        "10095",
-        "10075",
-        "10112",
-        "10100",
-        "10094",
-        "10113",
-        "10106",
-        "10070",
-        "10082",
-        "10076",
-        "10088",
-        "10115",
-        "10080",
-        "10067",
-        "10078",
-        "10104",
-        "10069",
-        "10071",
-        "10089",
-        "10065",
-        "10093",
-        "10102",
-        "10108",
-        "10111",
-        "10109",
-        "10074",
-        "10097",
-        "10086",
-        "10084",
-        "10110",
-        "10072",
-        "10098",
-        "10000",
-        "10073",
-        "10085",
-        "10091",
-        "10079",
+        jira.IssueType.instance.testMany10,
+        jira.IssueType.instance.Custom_issue_type_two@s,
+        jira.IssueType.instance.testMany43,
+        jira.IssueType.instance.testMany31,
+        jira.IssueType.instance.testMany23,
+        jira.IssueType.instance.testMany0,
+        jira.IssueType.instance.testMany42,
+        jira.IssueType.instance.testMany33,
+        jira.IssueType.instance.testMany25,
+        jira.IssueType.instance.Story,
+        jira.IssueType.instance.testMany2,
+        jira.IssueType.instance.testMany4,
+        jira.IssueType.instance.testMany37,
+        jira.IssueType.instance.testMany46,
+        jira.IssueType.instance.testMany9,
+        jira.IssueType.instance.testMany29,
+        jira.IssueType.instance.testMany47,
+        jira.IssueType.instance.testMany36,
+        jira.IssueType.instance.testMany19,
+        jira.IssueType.instance.testMany6,
+        jira.IssueType.instance.testMany41,
+        jira.IssueType.instance.testMany35,
+        jira.IssueType.instance.testMany7,
+        jira.IssueType.instance.testMany45,
+        jira.IssueType.instance.testMany14,
+        jira.IssueType.instance.testMany24,
+        jira.IssueType.instance.testMany18,
+        jira.IssueType.instance.testMany3,
+        jira.IssueType.instance.testMany8,
+        jira.IssueType.instance.testMany20,
+        jira.IssueType.instance.testMany12,
+        jira.IssueType.instance.testMany22,
+        jira.IssueType.instance.testMany44,
+        jira.IssueType.instance.testMany11,
+        jira.IssueType.instance.testMany15,
+        jira.IssueType.instance.testMany30,
+        jira.IssueType.instance.testMany1,
+        jira.IssueType.instance.testMany34,
+        jira.IssueType.instance.testMany40,
+        jira.IssueType.instance.testMany49,
+        jira.IssueType.instance.testMany50,
+        jira.IssueType.instance.testMany48,
+        jira.IssueType.instance.testMany17,
+        jira.IssueType.instance.testMany38,
+        jira.IssueType.instance.testMany28,
+        jira.IssueType.instance.testMany26,
+        jira.IssueType.instance.testMany5,
+        jira.IssueType.instance.testMany13,
+        jira.IssueType.instance.testMany39,
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.testMany16,
+        jira.IssueType.instance.testMany27,
+        jira.IssueType.instance.testMany32,
+        jira.IssueType.instance.testMany21,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10068"
+          workTypeId = jira.IssueType.instance.testMany10
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10103"
+          workTypeId = jira.IssueType.instance.testMany43
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10090"
+          workTypeId = jira.IssueType.instance.testMany31
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10081"
+          workTypeId = jira.IssueType.instance.testMany23
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10066"
+          workTypeId = jira.IssueType.instance.testMany0
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10101"
+          workTypeId = jira.IssueType.instance.testMany42
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10092"
+          workTypeId = jira.IssueType.instance.testMany33
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10083"
+          workTypeId = jira.IssueType.instance.testMany25
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10077"
+          workTypeId = jira.IssueType.instance.testMany2
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10099"
+          workTypeId = jira.IssueType.instance.testMany4
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10096"
+          workTypeId = jira.IssueType.instance.testMany37
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10105"
+          workTypeId = jira.IssueType.instance.testMany46
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10114"
+          workTypeId = jira.IssueType.instance.testMany9
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10087"
+          workTypeId = jira.IssueType.instance.testMany29
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10107"
+          workTypeId = jira.IssueType.instance.testMany47
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10095"
+          workTypeId = jira.IssueType.instance.testMany36
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10075"
+          workTypeId = jira.IssueType.instance.testMany19
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10112"
+          workTypeId = jira.IssueType.instance.testMany6
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10100"
+          workTypeId = jira.IssueType.instance.testMany41
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10094"
+          workTypeId = jira.IssueType.instance.testMany35
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10113"
+          workTypeId = jira.IssueType.instance.testMany7
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10106"
+          workTypeId = jira.IssueType.instance.testMany45
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10070"
+          workTypeId = jira.IssueType.instance.testMany14
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10082"
+          workTypeId = jira.IssueType.instance.testMany24
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10076"
+          workTypeId = jira.IssueType.instance.testMany18
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10088"
+          workTypeId = jira.IssueType.instance.testMany3
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10115"
+          workTypeId = jira.IssueType.instance.testMany8
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10080"
+          workTypeId = jira.IssueType.instance.testMany20
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10067"
+          workTypeId = jira.IssueType.instance.testMany12
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10078"
+          workTypeId = jira.IssueType.instance.testMany22
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10104"
+          workTypeId = jira.IssueType.instance.testMany44
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10069"
+          workTypeId = jira.IssueType.instance.testMany11
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10071"
+          workTypeId = jira.IssueType.instance.testMany15
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10089"
+          workTypeId = jira.IssueType.instance.testMany30
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10065"
+          workTypeId = jira.IssueType.instance.testMany1
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10093"
+          workTypeId = jira.IssueType.instance.testMany34
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10102"
+          workTypeId = jira.IssueType.instance.testMany40
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10108"
+          workTypeId = jira.IssueType.instance.testMany49
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10111"
+          workTypeId = jira.IssueType.instance.testMany50
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10109"
+          workTypeId = jira.IssueType.instance.testMany48
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10074"
+          workTypeId = jira.IssueType.instance.testMany17
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10097"
+          workTypeId = jira.IssueType.instance.testMany38
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10086"
+          workTypeId = jira.IssueType.instance.testMany28
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10084"
+          workTypeId = jira.IssueType.instance.testMany26
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10110"
+          workTypeId = jira.IssueType.instance.testMany5
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10072"
+          workTypeId = jira.IssueType.instance.testMany13
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10098"
+          workTypeId = jira.IssueType.instance.testMany39
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10073"
+          workTypeId = jira.IssueType.instance.testMany16
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10085"
+          workTypeId = jira.IssueType.instance.testMany27
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10091"
+          workTypeId = jira.IssueType.instance.testMany32
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10079"
+          workTypeId = jira.IssueType.instance.testMany21
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -1892,25 +1892,25 @@ jira.FieldScheme Default_Field_Scheme@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10046",
-        "10007",
-        "10005",
+        jira.IssueType.instance.Request_a_move@s,
+        jira.IssueType.instance.Story,
+        jira.IssueType.instance.Task,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10046"
+          workTypeId = jira.IssueType.instance.Request_a_move@s
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"

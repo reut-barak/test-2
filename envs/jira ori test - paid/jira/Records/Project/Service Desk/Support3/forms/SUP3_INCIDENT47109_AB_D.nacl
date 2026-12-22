@@ -1,0 +1,743 @@
+jira.Form SUP3_INCIDENT47109_AB_D@uss {
+  design = {
+    conditions = {
+      "1@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = [
+                {
+                  key = "1"
+                  value = [
+                    jira.CustomFieldContextOption.instance.Impact__select__c_Default_Configuration_Scheme_for_Impact_Minor___Localized@uuuuussssusds,
+                  ]
+                },
+              ]
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10037",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "1",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "2@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "NONE_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10037",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "2",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "3@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10037",
+                        ]
+                      },
+                    ],
+                    [
+                      {
+                        key = "fieldId"
+                        value = "2"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "1",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "3",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "4@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "AND"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "OR"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10037",
+                        ]
+                      },
+                    ],
+                    [
+                      {
+                        key = "fieldId"
+                        value = "2"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "1",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "4",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "5@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "3"
+                      },
+                      {
+                        key = "type"
+                        value = "EQUAL_TO"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10003",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "5",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "6@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "4"
+                      },
+                      {
+                        key = "type"
+                        value = "BETWEEN"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "1",
+                          "9",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "6",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "7@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = [
+                {
+                  key = "2"
+                  value = [
+                    "1",
+                  ]
+                },
+              ]
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "2"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "1",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "7",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+    }
+    layout = [
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "extension"
+            attrs = {
+              extensionKey = "question"
+              extensionType = "com.thinktilt.proforma"
+              parameters = {
+                id = 1
+              }
+              text = ""
+              layout = "default"
+              localId = "inc47109-1"
+            }
+          },
+          {
+            type = "extension"
+            attrs = {
+              extensionKey = "question"
+              extensionType = "com.thinktilt.proforma"
+              parameters = {
+                id = 2
+              }
+              text = ""
+              layout = "default"
+              localId = "inc47109-2"
+            }
+          },
+          {
+            type = "extension"
+            attrs = {
+              extensionKey = "question"
+              extensionType = "com.thinktilt.proforma"
+              parameters = {
+                id = 3
+              }
+              text = ""
+              layout = "default"
+              localId = "inc47109-3"
+            }
+          },
+          {
+            type = "extension"
+            attrs = {
+              extensionKey = "question"
+              extensionType = "com.thinktilt.proforma"
+              parameters = {
+                id = 4
+              }
+              text = ""
+              layout = "default"
+              localId = "inc47109-4"
+            }
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE P1 one of Minor"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE P2 none of Minor"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE P3 Minor AND Region x"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE P4 Minor OR Region x"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE P5 Details equals 10003"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE P6 Amount between 1 and 9"
+              },
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+              {
+                type = "text"
+                text = "VISIBLE P7 Region x only"
+              },
+            ]
+          },
+        ]
+      },
+    ]
+    questions = {
+      "1@" = {
+        choices = [
+        ]
+        description = ""
+        jiraField = jira.Field.instance.Impact__select__c
+        label = "Impact"
+        questionKey = ""
+        type = "cd"
+        validation = {
+          rq = false
+        }
+      }
+      "2@" = {
+        choices = [
+          {
+            id = "1"
+            label = "x"
+            other = false
+          },
+          {
+            id = "2"
+            label = "y"
+            other = false
+          },
+        ]
+        description = ""
+        label = "Region"
+        questionKey = ""
+        type = "cd"
+        validation = {
+          rq = false
+        }
+      }
+      "3@" = {
+        description = ""
+        label = "Details"
+        questionKey = ""
+        type = "ts"
+        validation = {
+          rq = false
+        }
+      }
+      "4@" = {
+        description = ""
+        label = "Amount"
+        questionKey = ""
+        type = "no"
+        validation = {
+          rq = false
+        }
+      }
+    }
+    sections = {
+      "1@" = {
+        sectionType = "b"
+        name = "P1 one of Minor"
+        conditions = [
+          "1",
+        ]
+      }
+      "2@" = {
+        sectionType = "b"
+        name = "P2 none of Minor"
+        conditions = [
+          "2",
+        ]
+      }
+      "3@" = {
+        sectionType = "b"
+        name = "P3 Minor AND Region x"
+        conditions = [
+          "3",
+        ]
+      }
+      "4@" = {
+        sectionType = "b"
+        name = "P4 Minor OR Region x"
+        conditions = [
+          "4",
+        ]
+      }
+      "5@" = {
+        sectionType = "b"
+        name = "P5 Details equals 10003"
+        conditions = [
+          "5",
+        ]
+      }
+      "6@" = {
+        sectionType = "b"
+        name = "P6 Amount between 1 and 9"
+        conditions = [
+          "6",
+        ]
+      }
+      "7@" = {
+        sectionType = "b"
+        name = "P7 Region x only"
+        conditions = [
+          "7",
+        ]
+      }
+    }
+    settings = {
+      name = "INCIDENT47109 AB D"
+      submit = {
+        lock = false
+        pdf = false
+      }
+    }
+  }
+  _parent = [
+    jira.Project.instance.Support3,
+  ]
+}

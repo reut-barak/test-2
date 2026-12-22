@@ -18,6 +18,7 @@ jira.ObjectTypeAttribute repro_8325_a1_reftob {
   uniqueAttribute = false
   lockedConfiguration = false
   defaultTypeId = -1
+  additionalValue = jira.ObjectSchemaReferenceType.instance.repro_8325__repro_owner
   typeValue = jira.ObjectType.instance.repro_8325_b1
   _alias = "reftob"
 }

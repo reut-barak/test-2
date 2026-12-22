@@ -16,11 +16,11 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           description = ""
         },
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           description = ""
         },
       ]
@@ -112,11 +112,11 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
         },
       ]
@@ -150,7 +150,7 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
         },
       ]
@@ -228,11 +228,11 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Provide a short name to identify this epic."
           rendererType = "jira-text-renderer"
@@ -245,11 +245,11 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Status field for Jira use only."
           rendererType = "jira-text-renderer"
@@ -262,11 +262,11 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Color field for Jira Software use only."
           rendererType = "jira-text-renderer"
@@ -434,18 +434,18 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10000",
-        "10007",
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.Story,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = true
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = true
           description = ""
           rendererType = "jira-text-renderer"
@@ -598,18 +598,18 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
         "CHANGE_RENDERER_TYPE",
       ]
       restrictedToWorkTypes = [
-        "10007",
-        "10005",
+        jira.IssueType.instance.Story,
+        jira.IssueType.instance.Task,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -1929,11 +1929,11 @@ jira.FieldScheme test_LNCMPNPRJT_and_1_other_space@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           description = ""
         },
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
           description = ""
         },
@@ -2011,11 +2011,11 @@ Examples: 4d, 5h 30m, 60m and 3w.
       }
       workTypeParameters = [
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
         },
       ]

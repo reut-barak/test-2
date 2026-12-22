@@ -1,0 +1,9 @@
+jira.Field Archived__softArchived {
+  name = "Archived"
+  schema = {
+    type = "softArchived"
+    system = "softArchived"
+  }
+  description = ""
+  _alias = "Archived"
+}

@@ -1,5 +1,5 @@
 jira.Behavior Real2 {
-  description = "2"
+  description = "A/B 8329"
   name = "Real2"
   enabled = true
   config = [

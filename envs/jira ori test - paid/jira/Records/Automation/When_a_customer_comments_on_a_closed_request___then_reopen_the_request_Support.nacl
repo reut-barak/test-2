@@ -108,6 +108,7 @@ jira.Automation When_a_customer_comments_on_a_closed_request___then_reopen_the_r
   editRestrictions = {
     trigger = "CONFIG_ONLY"
     components = "CONFIG_ONLY"
+    details = "UNRESTRICTED"
     allowConversionToNormalRule = false
   }
   isAgentic = false

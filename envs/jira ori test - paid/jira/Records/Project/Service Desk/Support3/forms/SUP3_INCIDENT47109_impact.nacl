@@ -1,0 +1,174 @@
+jira.Form SUP3_INCIDENT47109_impact@us {
+  design = {
+    conditions = {
+      "1@" = {
+        i = {
+          co = {
+            cIds = [
+              {
+                key = "1"
+                value = [
+                  jira.CustomFieldContextOption.instance.Impact__select__c_Default_Configuration_Scheme_for_Impact_Minor___Localized@uuuuussssusds,
+                ]
+              },
+            ]
+          }
+        }
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "1",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+      "2@" = {
+        i = [
+          {
+            key = "co"
+            value = {
+              cIds = {
+              }
+            }
+          },
+          {
+            key = "operator"
+            value = "OR"
+          },
+          {
+            key = "groups"
+            value = [
+              [
+                {
+                  key = "operator"
+                  value = "AND"
+                },
+                {
+                  key = "checks"
+                  value = [
+                    [
+                      {
+                        key = "fieldId"
+                        value = "1"
+                      },
+                      {
+                        key = "type"
+                        value = "SOME_OF"
+                      },
+                      {
+                        key = "constraint"
+                        value = [
+                          "10003",
+                        ]
+                      },
+                    ],
+                  ]
+                },
+              ],
+            ]
+          },
+        ]
+        o = [
+          {
+            key = "sIds"
+            value = [
+              "2",
+            ]
+          },
+          {
+            key = "t"
+            value = "sh"
+          },
+        ]
+      }
+    }
+    layout = [
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "extension"
+            attrs = {
+              extensionKey = "question"
+              extensionType = "com.thinktilt.proforma"
+              parameters = {
+                id = 1
+              }
+              text = ""
+              layout = "default"
+              localId = "inc47109-1"
+            }
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+            ]
+          },
+        ]
+      },
+      {
+        version = 1
+        type = "doc"
+        content = [
+          {
+            type = "paragraph"
+            content = [
+            ]
+          },
+        ]
+      },
+    ]
+    questions = {
+      "1@" = {
+        choices = [
+        ]
+        description = ""
+        jiraField = jira.Field.instance.Impact__select__c
+        label = "Impact"
+        questionKey = ""
+        type = "cd"
+        validation = {
+          rq = false
+        }
+      }
+    }
+    sections = {
+      "1@" = {
+        sectionType = "b"
+        name = "s1 simple"
+        conditions = [
+          "1",
+        ]
+      }
+      "2@" = {
+        sectionType = "b"
+        name = "s2 grouped"
+        conditions = [
+          "2",
+        ]
+      }
+    }
+    settings = {
+      name = "INCIDENT47109 impact"
+      submit = {
+        lock = false
+        pdf = false
+      }
+    }
+  }
+  _parent = [
+    jira.Project.instance.Support3,
+  ]
+}

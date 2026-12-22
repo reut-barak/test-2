@@ -202,11 +202,11 @@ jira.FieldScheme Default_Field_Configuration_Scheme_LIOR1_space@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Provide a short name to identify this epic."
           rendererType = "jira-text-renderer"
@@ -219,11 +219,11 @@ jira.FieldScheme Default_Field_Configuration_Scheme_LIOR1_space@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Status field for Jira use only."
           rendererType = "jira-text-renderer"
@@ -236,11 +236,11 @@ jira.FieldScheme Default_Field_Configuration_Scheme_LIOR1_space@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Color field for Jira Software use only."
           rendererType = "jira-text-renderer"
@@ -408,18 +408,18 @@ jira.FieldScheme Default_Field_Configuration_Scheme_LIOR1_space@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10000",
-        "10007",
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.Story,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -1340,25 +1340,25 @@ jira.FieldScheme Default_Field_Configuration_Scheme_LIOR1_space@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10005",
-        "10007",
-        "10046",
+        jira.IssueType.instance.Task,
+        jira.IssueType.instance.Story,
+        jira.IssueType.instance.Request_a_move@s,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10046"
+          workTypeId = jira.IssueType.instance.Request_a_move@s
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
