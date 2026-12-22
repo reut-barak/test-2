@@ -97,39 +97,39 @@ jira.FieldScheme A_new_FCS@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10006",
-        "10005",
-        "10010",
-        "10000",
-        "10011",
+        jira.IssueType.instance.Sub_task@b,
+        jira.IssueType.instance.Task,
+        jira.IssueType.instance.Improvement,
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.New_Feature@s,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10006"
+          workTypeId = jira.IssueType.instance.Sub_task@b
           isRequired = false
           description = "Contains users needed for approval. This custom field was created by Jira Service Desk."
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
           description = "Contains users needed for approval. This custom field was created by Jira Service Desk."
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10010"
+          workTypeId = jira.IssueType.instance.Improvement
           isRequired = false
           description = "Contains users needed for approval. This custom field was created by Jira Service Desk."
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Contains users needed for approval. This custom field was created by Jira Service Desk."
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10011"
+          workTypeId = jira.IssueType.instance.New_Feature@s
           isRequired = false
           rendererType = "jira-text-renderer"
         },
@@ -236,11 +236,11 @@ jira.FieldScheme A_new_FCS@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Provide a short name to identify this epic."
           rendererType = "jira-text-renderer"
@@ -253,11 +253,11 @@ jira.FieldScheme A_new_FCS@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Status field for Jira use only."
           rendererType = "jira-text-renderer"
@@ -270,11 +270,11 @@ jira.FieldScheme A_new_FCS@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Color field for Jira Software use only."
           rendererType = "jira-text-renderer"
@@ -442,18 +442,18 @@ jira.FieldScheme A_new_FCS@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10007",
-        "10000",
+        jira.IssueType.instance.Story,
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -1268,7 +1268,7 @@ jira.FieldScheme A_new_FCS@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10008"
+          workTypeId = jira.IssueType.instance.Bug
           isRequired = true
         },
       ]
@@ -1852,7 +1852,7 @@ jira.FieldScheme A_new_FCS@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10008"
+          workTypeId = jira.IssueType.instance.Bug
           description = ""
         },
       ]

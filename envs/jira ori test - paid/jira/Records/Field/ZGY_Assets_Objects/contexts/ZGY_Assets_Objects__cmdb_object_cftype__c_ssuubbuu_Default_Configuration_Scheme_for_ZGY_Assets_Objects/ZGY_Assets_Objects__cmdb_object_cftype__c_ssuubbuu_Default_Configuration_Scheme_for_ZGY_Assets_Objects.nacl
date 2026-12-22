@@ -12,7 +12,6 @@ jira.CustomFieldContext ZGY_Assets_Objects__cmdb_object_cftype__c_ssuubbuu_Defau
     multiple = false
     shouldSetDefaultValuesFromEmptySearch = false
     assignStrict = false
-    objectSchemaDisplayName = "automationAdd"
     customFieldId = "customfield_14150"
   }
   _parent = [

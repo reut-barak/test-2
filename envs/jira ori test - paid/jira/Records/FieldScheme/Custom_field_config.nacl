@@ -17,7 +17,7 @@ jira.FieldScheme Custom_field_config@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           description = "aaa"
         },
       ]
@@ -109,7 +109,7 @@ jira.FieldScheme Custom_field_config@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           isRequired = true
         },
       ]
@@ -143,7 +143,7 @@ jira.FieldScheme Custom_field_config@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           isRequired = true
         },
       ]
@@ -221,11 +221,11 @@ jira.FieldScheme Custom_field_config@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Provide a short name to identify this epic."
           rendererType = "jira-text-renderer"
@@ -238,11 +238,11 @@ jira.FieldScheme Custom_field_config@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Status field for Jira use only."
           rendererType = "jira-text-renderer"
@@ -255,11 +255,11 @@ jira.FieldScheme Custom_field_config@s {
         "ADD",
       ]
       restrictedToWorkTypes = [
-        "10000",
+        jira.IssueType.instance.Epic,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = "Epic Color field for Jira Software use only."
           rendererType = "jira-text-renderer"
@@ -427,18 +427,18 @@ jira.FieldScheme Custom_field_config@s {
         "CHANGE_DESCRIPTION",
       ]
       restrictedToWorkTypes = [
-        "10000",
-        "10007",
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.Story,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10007"
+          workTypeId = jira.IssueType.instance.Story
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -591,39 +591,39 @@ jira.FieldScheme Custom_field_config@s {
         "CHANGE_RENDERER_TYPE",
       ]
       restrictedToWorkTypes = [
-        "10008",
-        "10000",
-        "10038",
-        "10039",
-        "10005",
+        jira.IssueType.instance.Bug,
+        jira.IssueType.instance.Epic,
+        jira.IssueType.instance.LiorIssueTypeRenamed,
+        jira.IssueType.instance.AnIssueSubType,
+        jira.IssueType.instance.Task,
       ]
       workTypeParameters = [
         {
-          workTypeId = "10008"
+          workTypeId = jira.IssueType.instance.Bug
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10000"
+          workTypeId = jira.IssueType.instance.Epic
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10038"
+          workTypeId = jira.IssueType.instance.LiorIssueTypeRenamed
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10039"
+          workTypeId = jira.IssueType.instance.AnIssueSubType
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
         },
         {
-          workTypeId = "10005"
+          workTypeId = jira.IssueType.instance.Task
           isRequired = false
           description = ""
           rendererType = "jira-text-renderer"
@@ -1851,7 +1851,7 @@ jira.FieldScheme Custom_field_config@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           description = ""
         },
       ]
@@ -1869,7 +1869,7 @@ jira.FieldScheme Custom_field_config@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           description = ""
         },
       ]
@@ -1941,7 +1941,7 @@ jira.FieldScheme Custom_field_config@s {
       }
       workTypeParameters = [
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           description = "desc"
         },
       ]
@@ -2018,7 +2018,7 @@ Examples: 4d, 5h 30m, 60m and 3w.
       }
       workTypeParameters = [
         {
-          workTypeId = "10009"
+          workTypeId = jira.IssueType.instance.Custom_issue_type_two@s
           isRequired = true
         },
       ]
