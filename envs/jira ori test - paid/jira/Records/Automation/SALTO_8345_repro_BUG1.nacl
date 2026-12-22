@@ -63,7 +63,7 @@ jira.Automation SALTO_8345_repro_BUG1 {
               ]
               children = [
               ]
-              rawValue = "SALTO-8345 v1: My Direct Report branch"
+              rawValue = "SALTO-8345 v2: My Direct Report branch"
             },
             {
               component = "ACTION"
@@ -77,7 +77,7 @@ jira.Automation SALTO_8345_repro_BUG1 {
                     }
                     fieldType = "description"
                     type = "SET"
-                    rawValue = "SALTO-8345 original description"
+                    rawValue = "SALTO-8345 UPDATED description (deployed by Salto)"
                   },
                 ]
                 sendNotifications = false
@@ -86,6 +86,39 @@ jira.Automation SALTO_8345_repro_BUG1 {
               ]
               children = [
               ]
+            },
+          ]
+        },
+        {
+          component = "CONDITION_BLOCK"
+          type = "jira.condition.if.block"
+          value = {
+            conditionMatchType = "ALL"
+          }
+          conditions = [
+            {
+              component = "CONDITION"
+              type = "jira.comparator.condition"
+              value = {
+                first = "{{issue.summary}}"
+                second = "SALTO-8345 manager not reporter"
+                operator = "EQUALS"
+              }
+              conditions = [
+              ]
+              children = [
+              ]
+            },
+          ]
+          children = [
+            {
+              component = "ACTION"
+              type = "codebarrel.action.log"
+              conditions = [
+              ]
+              children = [
+              ]
+              rawValue = "SALTO-8345 v2: NEW Someone Else branch (manager is not the reporter)"
             },
           ]
         },
