@@ -228,6 +228,9 @@ jira.Automation SALTO_8345_repro_BUG1 {
     {
       projectId = jira.Project.instance.BUG1
     },
+    {
+      projectId = jira.Project.instance.Support
+    },
   ]
   labels = [
   ]
