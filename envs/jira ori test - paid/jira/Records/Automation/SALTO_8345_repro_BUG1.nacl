@@ -241,7 +241,7 @@ jira.Automation SALTO_8345_repro_BUG1 {
   partitionId = "690eab9f-88e6-4d26-8b34-8d25a831a882"
   checksum = {
     version = 3
-    value = "108920364b96225839b264aa6eba48f0e90cf5ab2cc2ef5f10d74df96b6b7da2"
+    value = "b9178079ecafba28a2a73acef5738a1b33b56cdc3052443e85817f241ae7aa9c"
   }
   isAgentic = false
   _alias = "SALTO-8345 repro"
