@@ -101,6 +101,39 @@ jira.Automation SALTO_8345_repro_BUG1 {
               type = "jira.comparator.condition"
               value = {
                 first = "{{issue.summary}}"
+                second = "SALTO-8345 v4 new branch"
+                operator = "EQUALS"
+              }
+              conditions = [
+              ]
+              children = [
+              ]
+            },
+          ]
+          children = [
+            {
+              component = "ACTION"
+              type = "codebarrel.action.log"
+              conditions = [
+              ]
+              children = [
+              ]
+              rawValue = "SALTO-8345 v4: NEW branch"
+            },
+          ]
+        },
+        {
+          component = "CONDITION_BLOCK"
+          type = "jira.condition.if.block"
+          value = {
+            conditionMatchType = "ALL"
+          }
+          conditions = [
+            {
+              component = "CONDITION"
+              type = "jira.comparator.condition"
+              value = {
+                first = "{{issue.summary}}"
                 second = "SALTO-8345 manager not reporter"
                 operator = "EQUALS"
               }
@@ -118,7 +151,7 @@ jira.Automation SALTO_8345_repro_BUG1 {
               ]
               children = [
               ]
-              rawValue = "SALTO-8345 v2: NEW Someone Else branch (manager is not the reporter)"
+              rawValue = "SALTO-8345 v4: EDITED Someone Else branch"
             },
           ]
         },
@@ -151,7 +184,7 @@ jira.Automation SALTO_8345_repro_BUG1 {
               ]
               children = [
               ]
-              rawValue = "SALTO-8345 v3: NEW branch deployed over a Jira draft"
+              rawValue = "SALTO-8345 v4: EDITED third branch"
             },
           ]
         },
